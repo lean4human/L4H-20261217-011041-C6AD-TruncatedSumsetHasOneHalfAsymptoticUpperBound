@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011041-C6AD-TruncatedSumsetHasOneHalfAsymptoticUpperBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "48f5d185a086748f94124221ae7f92083295419874ef2bc83d326a92817eeda2",
+      "source": {
+        "revision": "48de0a5418e29055d3d7108d991c2b74e83f7704",
+        "path": "README.md",
+        "sha256": "6be60dfa76ed302bd9c458571500e2fafda67f8571ff914c772af16a9cfecdc6",
+        "authors": [
+          "Paul Erdős",
+          "Róbert Freud"
+        ],
+        "locator": "Proposition 1, printed page 203, the right inequality with coefficient one half.",
+        "prior_credit": "Paul Erdős and Róbert Freud established the two asymptotic inequalities in Proposition 1. Thomas F. Bloom records them in the formulation of Erdős Problem 819."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every $\\varepsilon>0$, all sufficiently large $N$ satisfy $f(N)\\le (1/2+\\varepsilon)N$.",
+          "title": "Erdős–Freud one-half upper bound for truncated sumsets",
+          "value": "This fixes the leading upper bound for the truncated count obtained from counting unordered pairs with repetition."
+        },
+        "zh": {
+          "statement": "对每个 $\\varepsilon>0$，当 $N$ 充分大时，均有 $f(N)\\le (1/2+\\varepsilon)N$。",
+          "title": "埃尔德什–弗洛伊德截断和集的二分之一渐近上界",
+          "value": "这个命题用允许重复元素的无序二元组计数，固定截断计数的首项上界。"
+        }
+      }
+    }
+  }
 }
